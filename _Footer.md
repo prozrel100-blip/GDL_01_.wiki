@@ -1,0 +1,1 @@
+[Справочное руководство GDL]https://gdl.graphisoft.com/reference-guide/(url)
